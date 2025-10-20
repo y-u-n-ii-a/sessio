@@ -1,0 +1,20 @@
+[project]
+name = "sessio"
+version = "0.1.0"
+description = "SQLAlchemy utils to work with sessions."
+readme = "README.md"
+requires-python = ">=3.7"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Yuniia Olkhova", email = "yuniiaolkhova@gmail.com" }
+]
+dependencies = [
+    "sqlalchemy>=2.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/y-u-n-ii-a/sessio"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
